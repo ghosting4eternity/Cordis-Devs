@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Meta -->
+  <meta name="description" content="Cordis Devs builds software people enjoy using. Custom software, web applications, and digital products.">
+  <meta property="og:title" content="Cordis Devs — Heart of Technology.">
+  <meta property="og:description" content="We build software people enjoy using.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0C0C0C">
+
+  <title>Cordis Devs — Heart of Technology.</title>
+
+  <!-- Favicon: use assets/images/cordis1.jpeg when converted to .ico -->
+
+  <!-- Fonts: Cormorant Garamond + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/project-detail.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ════════════════ Loading Screen ════════════════ -->
+  <div class="loader" role="status" aria-label="Loading">
+    <div class="loader-content">
+      <img src="assets/images/cordis1.jpeg" alt="Cordis Devs" class="loader-logo">
+      <p class="loader-label">Cordis Devs</p>
+    </div>
+  </div>
+
+  <!-- ════════════════ Custom Cursor ════════════════ -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ════════════════ Navigation ════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-brand" aria-label="Cordis Devs Home">
+        <img src="assets/images/cordis1.jpeg" alt="Cordis Devs" class="nav-brand-logo">
+        <span class="nav-brand-text">
+          <span class="nav-brand-name">Cordis Devs</span>
+          <span class="nav-brand-slogan">Heart of Technology.</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <a href="contact.html" class="nav-cta">Let's Talk</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="nav-overlay"></div>
+  </nav>
+
+<div id="page-content">
+
+  <!-- ════════════════ Hero ════════════════ -->
+  <section class="hero" aria-label="Hero">
+    <img src="assets/images/R.png" alt="" class="hero-bg-image" aria-hidden="true" loading="lazy">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-tagline reveal" data-animation="fade-up">
+          Beneath the surface,<br>beauty lies in pure logic.
+        </h1>
+        <p class="hero-lead reveal" data-animation="fade-up">
+          Great software is not built to impress. It is built to last. Every line of code, every interface decision — purposeful, intentional, and quietly beautiful. We build products that solve real problems without demanding attention for themselves.
+        </p>
+        <div class="hero-actions reveal" data-animation="fade-up">
+          <a href="contact.html" class="btn btn-primary btn-lg">Contact Us</a>
+          <a href="projects.html" class="btn btn-outline btn-lg">Explore Projects</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="hero-scroll-label">Scroll</span>
+      <svg class="hero-scroll-arrow" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <path d="M6 10l8 8 8-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ════════════════ Who We Are ════════════════ -->
+  <section class="section" aria-label="Who we are">
+    <div class="container">
+      <div class="container-narrow">
+        <span class="section-label reveal" data-animation="fade-up">Who We Are</span>
+        <h2 class="section-title reveal" data-animation="fade-up">Heart of Technology.</h2>
+        <p class="lead reveal" data-animation="fade-up">
+          Cordis Devs exists because we believe software should be built with care. Not for the sake of technology, but for the people who use it every day.
+        </p>
+        <p class="lead reveal" data-animation="fade-up">
+          Our name comes from the Latin word for heart. It reflects how we work — with genuine investment in the outcome, not just the output. We are a small team, and we intend to stay that way.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ What We Believe ════════════════ -->
+  <section class="section" aria-label="What we believe">
+    <div class="container">
+      <div class="section-sm mb-12">
+        <span class="section-label reveal" data-animation="fade-up">What We Believe</span>
+        <h2 class="section-title reveal" data-animation="fade-up">Four principles that guide everything we build.</h2>
+      </div>
+
+      <div class="philosophy-grid stagger">
+        <div class="philosophy-card">
+          <span class="philosophy-card-number">01</span>
+          <h3 class="philosophy-card-title">Software is communication</h3>
+          <p class="philosophy-card-text">Code connects people, ideas, and businesses. Every line we write should make that connection stronger.</p>
+        </div>
+        <div class="philosophy-card">
+          <span class="philosophy-card-number">02</span>
+          <h3 class="philosophy-card-title">Simplicity wins</h3>
+          <p class="philosophy-card-text">The best solution is the simplest one that solves the problem completely. We resist the urge to over-engineer.</p>
+        </div>
+        <div class="philosophy-card">
+          <span class="philosophy-card-number">03</span>
+          <h3 class="philosophy-card-title">Build to last</h3>
+          <p class="philosophy-card-text">Technology should be maintainable, not disposable. We write code that the next developer will thank us for.</p>
+        </div>
+        <div class="philosophy-card">
+          <span class="philosophy-card-number">04</span>
+          <h3 class="philosophy-card-title">Purpose first</h3>
+          <p class="philosophy-card-text">Every feature should earn its place. If it does not solve a real problem, it does not belong in the product.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ Belief Statement ════════════════ -->
+  <section class="belief" aria-label="Our belief">
+    <div class="container">
+      <div class="belief-content">
+        <blockquote class="belief-text reveal" data-animation="fade-up">
+          "Software is not merely code. It is communication between people, ideas, and businesses."
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ Selected Projects ════════════════ -->
+  <section class="section" aria-label="Selected projects">
+    <div class="container">
+      <div class="section-sm mb-12">
+        <span class="section-label reveal" data-animation="fade-up">Our Work</span>
+        <h2 class="section-title reveal" data-animation="fade-up">Projects we are building.</h2>
+      </div>
+
+      <div class="projects-grid stagger">
+        <article class="project-card" data-project-id="cordis-website">
+          <div class="project-card-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Cordis Devs Website" loading="lazy">
+          </div>
+          <div class="project-card-body">
+            <span class="project-card-tag">Internal Project</span>
+            <h3 class="project-card-title">Cordis Devs Website</h3>
+            <p class="project-card-text">Our official website. Built to establish our digital identity, showcase our team and work, and represent who we are to clients and the world.</p>
+            <div class="project-card-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-project-id="bookvendor-bd">
+          <div class="project-card-image">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="Book Vendor BD Website" loading="lazy">
+          </div>
+          <div class="project-card-body">
+            <span class="project-card-tag">Client Project</span>
+            <h3 class="project-card-title">Book Vendor BD Website</h3>
+            <p class="project-card-text">A complete website for a Bangladeshi book store. Our first official client project, focused on making book discovery simple and enjoyable.</p>
+            <div class="project-card-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-12" style="text-align: center;">
+        <a href="projects.html" class="btn btn-outline">View All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ Services ════════════════ -->
+  <section class="section" aria-label="Our services">
+    <div class="container">
+      <div class="section-sm mb-12">
+        <span class="section-label reveal" data-animation="fade-up">Services</span>
+        <h2 class="section-title reveal" data-animation="fade-up">What we can build for you.</h2>
+      </div>
+
+      <div class="grid grid-3 stagger">
+        <article class="service-card">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <path d="M8 21h8"/>
+              <path d="M12 17v4"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Custom Software</h3>
+          <p class="service-card-text">Tailored applications built from the ground up to fit your exact requirements. No templates, no compromises.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M12 1v2"/>
+              <path d="M12 21v2"/>
+              <path d="M4.22 4.22l1.42 1.42"/>
+              <path d="M18.36 18.36l1.42 1.42"/>
+              <path d="M1 12h2"/>
+              <path d="M21 12h2"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Web Applications</h3>
+          <p class="service-card-text">Responsive, performant web apps built with modern technology. From dashboards to platforms — we build what works.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Business Websites</h3>
+          <p class="service-card-text">Clean, professional websites that represent your business well. Fast, accessible, and designed to convert.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Automation</h3>
+          <p class="service-card-text">Streamline repetitive tasks and workflows. We build tools that save your team time and reduce human error.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M2 20 12 4l10 16"/>
+              <path d="M6 14h12"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">UI Design</h3>
+          <p class="service-card-text">Thoughtful interfaces that are a pleasure to use. We design for clarity, accessibility, and delight.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </div>
+          <h3 class="service-card-title">Consultation</h3>
+          <p class="service-card-text">Not sure what you need? We can help you figure it out. Technical advice, architecture review, or project planning.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ How We Work ════════════════ -->
+  <section class="section" aria-label="How we work">
+    <div class="container">
+      <div class="container-narrow">
+        <span class="section-label reveal" data-animation="fade-up">How We Work</span>
+        <h2 class="section-title reveal" data-animation="fade-up">A process built around clarity.</h2>
+      </div>
+
+      <div class="process-list stagger">
+        <div class="process-item">
+          <span class="process-number">01</span>
+          <div>
+            <h3 class="process-title">Discovery</h3>
+            <p class="process-text">We start by understanding your problem, your users, and your goals. No assumptions — just questions.</p>
+          </div>
+        </div>
+        <div class="process-item">
+          <span class="process-number">02</span>
+          <div>
+            <h3 class="process-title">Design</h3>
+            <p class="process-text">We map out the solution before writing code. Architecture, interfaces, and behaviour are planned with care.</p>
+          </div>
+        </div>
+        <div class="process-item">
+          <span class="process-number">03</span>
+          <div>
+            <h3 class="process-title">Build</h3>
+            <p class="process-text">We develop iteratively, sharing progress as we go. You see the product take shape from day one.</p>
+          </div>
+        </div>
+        <div class="process-item">
+          <span class="process-number">04</span>
+          <div>
+            <h3 class="process-title">Launch &amp; Support</h3>
+            <p class="process-text">We deploy, document, and hand over. But we do not disappear — we remain available when you need us.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ Reviews ════════════════ -->
+  <section class="section" aria-label="Client reviews">
+    <div class="container">
+      <div class="section-sm mb-12">
+        <span class="section-label reveal" data-animation="fade-up">What Clients Say</span>
+        <h2 class="section-title reveal" data-animation="fade-up">Trusted by people who build things.</h2>
+      </div>
+
+      <div class="reviews-grid stagger">
+        <blockquote class="review">
+          <p class="review-text">"They took a complicated problem and made it feel simple. The team understood our needs before we finished explaining them."</p>
+          <footer class="review-author">
+            <div class="review-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Sarah Mitchell" loading="lazy"></div>
+            <div>
+              <cite class="review-name">Sarah Mitchell</cite>
+              <span class="review-role">Operations Director, EduConnect</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="review">
+          <p class="review-text">"We had been let down by agencies before. Cordis delivered on time, on budget, and the product works exactly as promised."</p>
+          <footer class="review-author">
+            <div class="review-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Tom Harding" loading="lazy"></div>
+            <div>
+              <cite class="review-name">Tom Harding</cite>
+              <span class="review-role">Founder, Harding Retail</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ Latest Articles ════════════════ -->
+  <section class="section" aria-label="Latest articles">
+    <div class="container">
+      <div class="section-sm mb-12">
+        <span class="section-label reveal" data-animation="fade-up">Latest Articles</span>
+        <h2 class="section-title reveal" data-animation="fade-up">Thoughts on building software.</h2>
+      </div>
+
+      <div class="container-narrow stagger">
+        <article class="blog-card">
+          <time class="blog-card-date" datetime="2026-06-20">June 20, 2026</time>
+          <h3 class="blog-card-title">
+            <a href="blog.html">Why Simplicity Wins in Software</a>
+          </h3>
+          <p class="blog-card-text">The most important lesson in engineering is also the hardest to practice: do not add what is not needed.</p>
+        </article>
+
+        <article class="blog-card">
+          <time class="blog-card-date" datetime="2026-06-06">June 6, 2026</time>
+          <h3 class="blog-card-title">
+            <a href="blog.html">Designing Products That Last</a>
+          </h3>
+          <p class="blog-card-text">Durability in software is not about code alone. It is about choices made long before the first line is written.</p>
+        </article>
+
+        <article class="blog-card">
+          <time class="blog-card-date" datetime="2026-05-22">May 22, 2026</time>
+          <h3 class="blog-card-title">
+            <a href="blog.html">Choosing Technology for the Right Reasons</a>
+          </h3>
+          <p class="blog-card-text">Every technology decision carries trade-offs. The key is knowing which trade-offs are worth making.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ Call to Action ════════════════ -->
+  <section class="cta-section" aria-label="Contact us">
+    <div class="container">
+      <div class="cta-content reveal" data-animation="fade-up">
+        <h2 class="cta-title">Have a project in mind?</h2>
+        <p class="cta-text">We would like to hear about it. Tell us what you are building, and we will tell you how we can help.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ Footer ════════════════ -->
+  </div>
+
+<footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="footer-brand" aria-label="Cordis Devs Home">
+          <img src="assets/images/cordis1.jpeg" alt="Cordis Devs" class="footer-brand-logo">
+          <span class="footer-brand-text">
+            <span class="footer-brand-name">Cordis Devs</span>
+            <span class="footer-brand-slogan">Heart of Technology.</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="team.html" class="footer-link">Team</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html" class="footer-link">Custom Software</a></li>
+            <li><a href="services.html" class="footer-link">Web Applications</a></li>
+            <li><a href="services.html" class="footer-link">UI Design</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Work</h4>
+          <ul class="footer-links">
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+            <li><a href="#" class="footer-link">GitHub</a></li>
+            <li><a href="#" class="footer-link">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Cordis Devs. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="GitHub">GitHub</a>
+          <a href="#" class="footer-social-link" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" class="footer-social-link" aria-label="Email">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Cordis Devs. We build software people enjoy using.">
+  <meta property="og:title" content="Contact — Cordis Devs">
+  <meta property="og:description" content="Heart of Technology.">
+  <meta name="theme-color" content="#0C0C0C">
+  <title>Contact — Cordis Devs</title>
+  <!-- Favicon: use assets/images/cordis1.jpeg when converted to .ico -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="loader" role="status" aria-label="Loading">
+    <div class="loader-content">
+      <img src="assets/images/cordis1.jpeg" alt="Cordis Devs" class="loader-logo">
+      <p class="loader-label">Cordis Devs</p>
+    </div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"></div>
+
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-brand" aria-label="Cordis Devs Home">
+        <img src="assets/images/cordis1.jpeg" alt="Cordis Devs" class="nav-brand-logo">
+        <span class="nav-brand-text">
+          <span class="nav-brand-name">Cordis Devs</span>
+          <span class="nav-brand-slogan">Heart of Technology.</span>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </div>
+      <a href="contact.html" class="nav-cta">Let's Talk</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav-overlay"></div>
+  </nav>
+
+<div id="page-content">
+
+  <section class="page-header">
+    <div class="container">
+      <div class="reveal" data-animation="fade-up">
+        <span class="section-label">Contact</span>
+        <h1 class="page-header-title">Get in touch.</h1>
+        <p class="page-header-text">Tell us what you are working on. We would like to hear about it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-form-wrap reveal" data-animation="fade-up">
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required>
+              <p class="form-error" id="nameError">Please enter your name.</p>
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="you@company.com" required>
+              <p class="form-error" id="emailError">Please enter a valid email address.</p>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-textarea" placeholder="Tell us about your project, idea, or question." required></textarea>
+              <p class="form-error" id="messageError">Please enter a message.</p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <p class="form-success-title">Thank you.</p>
+            <p class="form-success-text">Your message has been sent. We typically respond within 24 hours.</p>
+          </div>
+        </div>
+
+        <div class="reveal" data-animation="fade-up">
+          <div class="contact-info-piece">
+            <p class="contact-info-label">Email</p>
+            <p class="contact-info-value">hello@cordisdevs.com</p>
+          </div>
+          <div class="contact-info-piece">
+            <p class="contact-info-label">WhatsApp</p>
+            <p class="contact-info-value">+1 (555) 123-4567</p>
+          </div>
+          <div class="contact-info-piece">
+            <p class="contact-info-label">Location</p>
+            <p class="contact-info-value">San Francisco, CA</p>
+          </div>
+          <div class="contact-info-piece">
+            <p class="contact-info-label">Response Time</p>
+            <p class="contact-info-value">Typically within 24 hours</p>
+          </div>
+
+          <div style="margin-top: var(--space-8);">
+            <p class="contact-info-label" style="margin-bottom: var(--space-4);">Follow Us</p>
+            <div style="display: flex; gap: var(--space-3); flex-wrap: wrap;">
+              <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+              <a href="#" class="btn btn-outline btn-sm">LinkedIn</a>
+              <a href="#" class="btn btn-outline btn-sm">Facebook</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </div>
+
+<footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="footer-brand" aria-label="Cordis Devs Home">
+          <img src="assets/images/cordis1.jpeg" alt="Cordis Devs" class="footer-brand-logo">
+          <span class="footer-brand-text">
+            <span class="footer-brand-name">Cordis Devs</span>
+            <span class="footer-brand-slogan">Heart of Technology.</span>
+          </span>
+        </a>
+      </div>
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="team.html" class="footer-link">Team</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html" class="footer-link">Custom Software</a></li>
+            <li><a href="services.html" class="footer-link">Web Applications</a></li>
+            <li><a href="services.html" class="footer-link">UI Design</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Work</h4>
+          <ul class="footer-links">
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+            <li><a href="#" class="footer-link">GitHub</a></li>
+            <li><a href="#" class="footer-link">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Cordis Devs. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="GitHub">GitHub</a>
+          <a href="#" class="footer-social-link" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" class="footer-social-link" aria-label="Email">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

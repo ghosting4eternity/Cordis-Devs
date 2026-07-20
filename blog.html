@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thoughts on software, design, and technology from the Cordis Devs team.">
+  <meta property="og:title" content="Blog — Cordis Devs">
+  <meta property="og:description" content="Heart of Technology.">
+  <meta name="theme-color" content="#0C0C0C">
+  <title>Blog — Cordis Devs</title>
+  <!-- Favicon: use assets/images/cordis1.jpeg when converted to .ico -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="loader" role="status" aria-label="Loading">
+    <div class="loader-content">
+      <img src="assets/images/cordis1.jpeg" alt="Cordis Devs" class="loader-logo">
+      <p class="loader-label">Cordis Devs</p>
+    </div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"></div>
+
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-brand" aria-label="Cordis Devs Home">
+        <img src="assets/images/cordis1.jpeg" alt="Cordis Devs" class="nav-brand-logo">
+        <span class="nav-brand-text">
+          <span class="nav-brand-name">Cordis Devs</span>
+          <span class="nav-brand-slogan">Heart of Technology.</span>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="team.html" class="nav-link">Team</a>
+        <a href="blog.html" class="nav-link active">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <a href="contact.html" class="nav-cta">Let's Talk</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav-overlay"></div>
+  </nav>
+
+<div id="page-content">
+
+  <section class="page-header">
+    <div class="container">
+      <div class="reveal" data-animation="fade-up">
+        <span class="section-label">Blog</span>
+        <h1 class="page-header-title">Thoughts on building software.</h1>
+        <p class="page-header-text">Written by the Cordis Devs team. No fluff, no marketing — just honest perspectives on technology, design, and engineering.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="blog-list stagger">
+        <a href="blog/posts/why-simplicity-wins-in-software.html" class="blog-card-link">
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+            </div>
+            <div class="blog-card-body">
+              <time class="blog-card-date" datetime="2026-06-20">June 20, 2026</time>
+              <h2 class="blog-card-title">Why Simplicity Wins in Software</h2>
+              <p class="blog-card-text">The most important lesson in engineering is also the hardest to practice: do not add what is not needed. Every feature, every dependency, every abstraction carries a cost. The best software is not the most feature-rich — it is the most focused.</p>
+            </div>
+          </article>
+        </a>
+
+        <a href="blog/posts/designing-products-that-last.html" class="blog-card-link">
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+            </div>
+            <div class="blog-card-body">
+              <time class="blog-card-date" datetime="2026-06-06">June 6, 2026</time>
+              <h2 class="blog-card-title">Designing Products That Last</h2>
+              <p class="blog-card-text">Durability in software is not about code alone. It is about decisions made long before the first line is written — the technology choices, the architecture patterns, the understanding of what users actually need.</p>
+            </div>
+          </article>
+        </a>
+
+        <a href="blog/posts/choosing-technology-for-the-right-reasons.html" class="blog-card-link">
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+            </div>
+            <div class="blog-card-body">
+              <time class="blog-card-date" datetime="2026-05-22">May 22, 2026</time>
+              <h2 class="blog-card-title">Choosing Technology for the Right Reasons</h2>
+              <p class="blog-card-text">Every technology decision carries trade-offs. The key is knowing which trade-offs are worth making for your specific context. We share how we approach technology selection at Cordis Devs.</p>
+            </div>
+          </article>
+        </a>
+
+        <a href="blog/posts/what-we-learned-from-our-first-year.html" class="blog-card-link">
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+            </div>
+            <div class="blog-card-body">
+              <time class="blog-card-date" datetime="2026-05-08">May 8, 2026</time>
+              <h2 class="blog-card-title">What We Learned From Our First Year</h2>
+              <p class="blog-card-text">Reflections on starting a software company. The things that surprised us, the mistakes we made, and the principles that kept us on track.</p>
+            </div>
+          </article>
+        </a>
+
+        <a href="blog/posts/on-estimates-and-honest-conversations.html" class="blog-card-link">
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80" alt="" loading="lazy">
+            </div>
+            <div class="blog-card-body">
+              <time class="blog-card-date" datetime="2026-04-24">April 24, 2026</time>
+              <h2 class="blog-card-title">On Estimates and Honest Conversations</h2>
+              <p class="blog-card-text">Why we stopped giving fixed-price quotes for unknown problems, and how honest conversations about uncertainty have made our client relationships stronger.</p>
+            </div>
+          </article>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  </div>
+
+<footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="footer-brand" aria-label="Cordis Devs Home">
+          <img src="assets/images/cordis1.jpeg" alt="Cordis Devs" class="footer-brand-logo">
+          <span class="footer-brand-text">
+            <span class="footer-brand-name">Cordis Devs</span>
+            <span class="footer-brand-slogan">Heart of Technology.</span>
+          </span>
+        </a>
+      </div>
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="team.html" class="footer-link">Team</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html" class="footer-link">Custom Software</a></li>
+            <li><a href="services.html" class="footer-link">Web Applications</a></li>
+            <li><a href="services.html" class="footer-link">UI Design</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Work</h4>
+          <ul class="footer-links">
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+            <li><a href="#" class="footer-link">GitHub</a></li>
+            <li><a href="#" class="footer-link">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 Cordis Devs. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="GitHub">GitHub</a>
+          <a href="#" class="footer-social-link" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" class="footer-social-link" aria-label="Email">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
